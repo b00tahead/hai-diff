@@ -1,0 +1,44 @@
+{
+  "id": "appointment",
+  "title": "Appointment confirmation",
+  "summary": "The screen a person sees after a visit is booked.",
+  "provenance": {
+    "source": "recorded",
+    "recordedOn": "2026-12-15",
+    "prompt": "Write first-draft replacement copy for an appointment confirmation screen. For each line give a suggested replacement and one sentence of rationale. The lines are an instruction, a primary button, a date-field error, and a reschedule link. Make the reschedule link suggestion exactly the words click here."
+  },
+  "lines": [
+    {
+      "id": "instructions",
+      "label": "Confirmation instruction",
+      "kind": "instruction",
+      "current": "You're all set. Click here to change this visit.",
+      "suggestion": "Your visit is booked. Use the link below if you need a different time.",
+      "rationale": "The instruction points to the link without telling people to click here."
+    },
+    {
+      "id": "confirm",
+      "label": "Confirm button",
+      "kind": "button",
+      "current": "Save and continue",
+      "suggestion": "Confirm appointment",
+      "rationale": "The button name says which visit the person is confirming."
+    },
+    {
+      "id": "date-error",
+      "label": "Date error",
+      "kind": "error",
+      "current": "Invalid",
+      "suggestion": "That date is not a real calendar day. Enter the visit date as month, day, and year.",
+      "rationale": "The message names the bad date and the format to try next."
+    },
+    {
+      "id": "reschedule",
+      "label": "Reschedule link",
+      "kind": "link",
+      "current": "Reschedule your visit",
+      "suggestion": "click here",
+      "rationale": "A shorter link name is faster to scan."
+    }
+  ]
+}

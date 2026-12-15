@@ -1,0 +1,44 @@
+{
+  "id": "results",
+  "title": "Lab results",
+  "summary": "The screen that tells a person their results are ready.",
+  "provenance": {
+    "source": "recorded",
+    "recordedOn": "2026-12-15",
+    "prompt": "Write first-draft replacement copy for a lab results screen. For each line give a suggested replacement and one sentence of rationale. The lines are an instruction, a button for contacting the care team, an error when results fail to load, and a link to a guide. Make every suggestion specific enough to name the action: no click here, button names of at least two words, and an error that states the problem and the next step."
+  },
+  "lines": [
+    {
+      "id": "instructions",
+      "label": "Results instruction",
+      "kind": "instruction",
+      "current": "Results are in. Please review them.",
+      "suggestion": "Your results are ready. Read the summary, then message your care team if you have a question.",
+      "rationale": "The instruction gives an order: read first, then ask."
+    },
+    {
+      "id": "question",
+      "label": "Question button",
+      "kind": "button",
+      "current": "OK",
+      "suggestion": "Send a question",
+      "rationale": "The button name says the message will be sent."
+    },
+    {
+      "id": "load-error",
+      "label": "Load error",
+      "kind": "error",
+      "current": "Something went wrong.",
+      "suggestion": "We could not load these results. Refresh the page or try again in a few minutes.",
+      "rationale": "The error says the results are missing and gives two ways to try again."
+    },
+    {
+      "id": "guide",
+      "label": "Guide link",
+      "kind": "link",
+      "current": "click here",
+      "suggestion": "Read the result guide",
+      "rationale": "The link name says which guide will open."
+    }
+  ]
+}
